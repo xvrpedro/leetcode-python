@@ -18,7 +18,6 @@ class Solution:
     def increasingTriplet(self, nums: list[int]) -> bool:
         st = float("inf")
         nd = float("inf")
-        rd = 0
 
         for num in nums:
             if num <= st:
@@ -26,6 +25,6 @@ class Solution:
             elif num <= nd:
                 nd = num
             else:
-                rd = num
+                return True
 
-        return True if st < nd < rd else False
+        return False
